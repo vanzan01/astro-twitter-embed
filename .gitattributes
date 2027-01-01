@@ -1,0 +1,2 @@
+# dist/ is committed build output: never convert its line endings on checkout.
+dist/** -text

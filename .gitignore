@@ -1,5 +1,5 @@
 node_modules/
-dist/
+.dist-check-*/
 .astro/
 *.log
 .DS_Store
