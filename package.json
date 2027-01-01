@@ -1,6 +1,6 @@
 {
   "name": "astro-twitter-embed",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Static Twitter/X embeds for Astro using {% twitter URL %} syntax. No MDX required, no client-side JS, AI-agent-friendly.",
   "type": "module",
   "main": "./dist/index.js",
@@ -18,7 +18,8 @@
     "build": "tsc",
     "build:demo": "npm run build && cd demo && npm install && npm run build",
     "dev": "tsc --watch",
-    "prepare": "npm run build",
+    "check:dist": "node scripts/check-dist.mjs",
+    "test": "node --test test/install.test.mjs",
     "prepublishOnly": "npm run build"
   },
   "keywords": [

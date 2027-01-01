@@ -140,6 +140,21 @@ if (result.success) {
 
 Static HTML with inline styles. Works everywhere. No polyfills needed.
 
+## Changes
+
+- **0.1.1** - The built files in `dist/` now ship in the repository and the `prepare` script is gone, so installing from GitHub no longer needs install scripts turned on.
+
+## Developing
+
+`dist/` is committed. After changing `src/` or upgrading TypeScript, run `npm run build` and commit the result.
+
+Before a release, run both checks:
+
+```bash
+npm run check:dist   # fails when dist/ differs from a fresh build
+npm test             # installs the package with --ignore-scripts and imports it
+```
+
 ## License
 
 MIT
